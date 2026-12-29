@@ -161,7 +161,7 @@
       '<div><h3>Quick Links</h3><ul><li><a href="about.html">About Us</a></li><li><a href="custom-cake.html">Custom Cakes</a></li><li><a href="tracking.html">Track Order</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="faq.html">FAQ</a></li><li><a href="blog.html">Blog / Recipes</a></li><li><a href="account.html">My Account</a></li></ul></div>' +
       '<div><h3>Categories</h3><ul><li><a href="products.html">All Products</a></li>' + Object.keys(CK.categories).map(function (k) { return '<li><a href="' + CK.categories[k].page + '">' + CK.categories[k].name + '</a></li>'; }).join('') + '</ul></div>' +
       '<div><h3>Contact</h3><ul><li><i class="fa-solid fa-location-dot"></i> Sri Lanka</li><li><i class="fa-solid fa-phone"></i> <a href="tel:' + CK.config.phone.replace(/\s/g, '') + '">' + CK.config.phone + '</a></li><li><i class="fa-solid fa-envelope"></i> <a href="mailto:' + CK.config.email + '">' + CK.config.email + '</a></li><li><i class="fa-regular fa-clock"></i> ' + CK.config.hours + '</li></ul></div>' +
-      '</div><p class="copy">© ' + new Date().getFullYear() + ' CLOUD KITCHEN. Academic demonstration website. No real orders or payments are processed.</p></div>';
+      '</div><p class="copy">© ' + new Date().getFullYear() + ' CLOUD KITCHEN.</p></div>';
 
     var extras = document.createElement('div');
     extras.innerHTML = '<button class="fab whatsapp" data-whatsapp aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></button>' +
