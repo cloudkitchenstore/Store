@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom Cake Orders | CLOUD KITCHEN</title>
+  <meta name="description" content="Design a custom birthday or wedding cake and get an estimated price in LKR.">
+  <meta name="keywords" content="custom cake order Sri Lanka, birthday cake design">
+  <meta property="og:title" content="Custom Cake Orders | CLOUD KITCHEN">
+  <meta property="og:description" content="Design a custom birthday or wedding cake and get an estimated price in LKR.">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/wishlist.js" defer></script>
+  <script src="js/account.js" defer></script>
+  <script src="js/tracking.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/custom-cake.js" defer></script>
+  <script src="js/content.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true"><span></span></div>
+  <header id="site-header"></header>
+  <main>
+<section class="page-hero"><div class="container"><h1>Custom Cake Orders</h1><p>Design your dream cake and see an estimate instantly.</p></div></section><section class="section "><div class="container"><div id="cake-root"><div class="split"><form class="panel" id="cake-form" novalidate><h2>Your Cake</h2><div class="form-row"><div class="field"><label for="k-type">Cake type</label><select id="k-type" name="type"></select></div><div class="field"><label for="k-flavour">Flavour</label><select id="k-flavour" name="flavour"></select></div><div class="field"><label for="k-size">Size</label><select id="k-size" name="size"></select></div><div class="field"><label for="k-weight">Weight</label><select id="k-weight" name="weight"></select></div></div><div class="field"><label for="k-design">Design</label><select id="k-design" name="design"></select></div><div class="field"><label for="k-message">Message on the cake (max 40 characters)</label><input id="k-message" name="message" type="text" maxlength="40" placeholder="Happy Birthday Amma!"></div><div class="field"><label for="k-date">Preferred delivery date</label><input id="k-date" name="date" type="date" required><span class="small muted" id="date-help"></span></div><div class="field"><label for="k-req">Special requirements (colours, theme, allergies)</label><textarea id="k-req" name="requirements" rows="4" maxlength="500"></textarea></div><div class="field"><label for="k-photo">Reference image (optional, stays in your browser)</label><input id="k-photo" name="photo" type="file" accept="image/*"><div id="photo-preview"></div></div><h3>Your Details</h3><div class="form-row"><div class="field"><label for="k-name">Name</label><input id="k-name" name="name" type="text" required></div><div class="field"><label for="k-phone">Phone</label><input id="k-phone" name="phone" type="tel" required data-rule="phone"></div></div><div class="field"><label for="k-email">Email</label><input id="k-email" name="email" type="email" required data-rule="email"></div><div class="field"><label for="k-address">Delivery address</label><input id="k-address" name="address" type="text" required></div><button class="btn block">Submit Custom Order</button></form><aside class="panel"><img src="images/cakes/custom-cake.jpg" alt="Customised cake example" style="border-radius:14px" class="mb"><h3>Estimated Price</h3><p class="price" id="estimate" style="font-size:2rem" aria-live="polite"></p><div id="preview"></div><div class="notice">This is an estimate only. Final custom cake pricing may require confirmation, depending on design detail, ingredients and delivery location.</div></aside></div></div></div></section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><p style="padding:20px;text-align:center">Please enable JavaScript to shop at CLOUD KITCHEN.</p></noscript>
+</body>
+</html>

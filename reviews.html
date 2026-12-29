@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Reviews | CLOUD KITCHEN</title>
+  <meta name="description" content="Read and write reviews about CLOUD KITCHEN products.">
+  <meta name="keywords" content="bakery reviews, feedback">
+  <meta property="og:title" content="Customer Reviews | CLOUD KITCHEN">
+  <meta property="og:description" content="Read and write reviews about CLOUD KITCHEN products.">
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/wishlist.js" defer></script>
+  <script src="js/account.js" defer></script>
+  <script src="js/tracking.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/custom-cake.js" defer></script>
+  <script src="js/content.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true"><span></span></div>
+  <header id="site-header"></header>
+  <main>
+<section class="page-hero"><div class="container"><h1>Customer Reviews</h1><p>Your feedback helps us bake better.</p></div></section><section class="section "><div class="container"><div class="split"><div><p class="mb" id="review-average"></p><p class="small muted mb">Entries marked "Sample" are demonstration text. Reviews you add are stored only in this browser.</p><div class="grid grid-2" id="review-list"></div></div><form class="panel" id="review-form" novalidate><h2>Write a Review</h2><fieldset style="border:0"><legend class="small"><b>Your rating</b></legend><div class="rating-input"><input type="radio" name="rating" id="star5" value="5"><label for="star5" aria-label="5 star"><i class="fa-solid fa-star"></i><span hidden>5</span></label><input type="radio" name="rating" id="star4" value="4"><label for="star4" aria-label="4 star"><i class="fa-solid fa-star"></i><span hidden>4</span></label><input type="radio" name="rating" id="star3" value="3"><label for="star3" aria-label="3 star"><i class="fa-solid fa-star"></i><span hidden>3</span></label><input type="radio" name="rating" id="star2" value="2"><label for="star2" aria-label="2 star"><i class="fa-solid fa-star"></i><span hidden>2</span></label><input type="radio" name="rating" id="star1" value="1"><label for="star1" aria-label="1 star"><i class="fa-solid fa-star"></i><span hidden>1</span></label></div></fieldset><div class="field"><label for="r-name">Your name</label><input id="r-name" name="name" type="text" required maxlength="50"></div><div class="field"><label for="r-product">Product</label><select id="r-product" name="product"></select></div><div class="field"><label for="r-comment">Your feedback</label><textarea id="r-comment" name="comment" rows="4" required minlength="10" maxlength="500"></textarea></div><button class="btn block">Submit Feedback</button></form></div></div></section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript><p style="padding:20px;text-align:center">Please enable JavaScript to shop at CLOUD KITCHEN.</p></noscript>
+</body>
+</html>
