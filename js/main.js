@@ -6,15 +6,15 @@
   /* ===== EDIT YOUR BUSINESS DETAILS HERE ===== */
   CK.config = {
     name: 'CLOUD KITCHEN',
-    email: 'cloudkitchen@example.com',
-    phone: '+94 XX XXX XXXX',
-    whatsapp: '94XXXXXXXXX',        // digits only, e.g. country code then number
+    email: 'sarasiileesha09@gmail.com',
+    phone: '+94 761628720',
+    whatsapp: '94 761628720',        // digits only, e.g. country code then number
     facebook: '',                   // paste your page URL
     instagram: '',
     tiktok: '',
     mapEmbedUrl: '',                // Google Maps > Share > Embed a map > the src URL
     deliveryFee: 350,
-    freeDeliveryOver: 7500,
+    freeDeliveryOver: 5000,
     hours: 'Monday – Saturday: 8.00 AM – 8.00 PM, Sunday: 9.00 AM – 5.00 PM'
   };
 
